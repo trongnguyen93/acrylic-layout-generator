@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.png
+*.xlsx
+acrylic_layouts/
+overlay_check/
+all_split_images/
+print_parts/
+cut_parts/
