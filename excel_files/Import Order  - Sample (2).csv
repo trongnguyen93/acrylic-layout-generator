@@ -1,0 +1,7 @@
+order_number,product,design,mockup,quantity,name,phone,address1,address2,city,zip,state,country,note
+TMZ-SAMPLE-01,HorizontalOrnament13-size4-sample,https://dinhtu2508.s3.dualstack.ap-southeast-2.amazonaws.com/Sample/4in%20%282%29.png,,5,Alex O’Brien,+1 619-854-2705 ext. 24242,11W THORWALD AVE,,HAMPTON,03842-4239,NH,US,
+TMZ-SAMPLE-02,HorizontalOrnament13-size4-sample,https://dinhtu2508.s3.dualstack.ap-southeast-2.amazonaws.com/Sample/4in%20%281%29.png,,5,Alex O’Brien,+1 619-854-2705 ext. 24243,11W THORWALD AVE,,HAMPTON,03842-4240,NH,US,
+TMZ-SAMPLE-03,HorizontalOrnament13-size5-sample,https://dinhtu2508.s3.dualstack.ap-southeast-2.amazonaws.com/Sample/5in%20%282%29.png,,3,Alex O’Brien,+1 619-854-2705 ext. 24244,11W THORWALD AVE,,HAMPTON,03842-4241,NH,US,
+TMZ-SAMPLE-04,HorizontalOrnament13-size5-sample,https://dinhtu2508.s3.dualstack.ap-southeast-2.amazonaws.com/Sample/5in%20%281%29.png,,3,Alex O’Brien,+1 619-854-2705 ext. 24245,11W THORWALD AVE,,HAMPTON,03842-4242,NH,US,
+TMZ-SAMPLE-05,HorizontalOrnament13-size6-sample,https://dinhtu2508.s3.dualstack.ap-southeast-2.amazonaws.com/Sample/6in%20%282%29.png,,2,Alex O’Brien,+1 619-854-2705 ext. 24246,11W THORWALD AVE,,HAMPTON,03842-4243,NH,US,
+TMZ-SAMPLE-06,HorizontalOrnament13-size6-sample,https://dinhtu2508.s3.dualstack.ap-southeast-2.amazonaws.com/Sample/6in%20%281%29.png,,2,Alex O’Brien,+1 619-854-2705 ext. 24247,11W THORWALD AVE,,HAMPTON,03842-4244,NH,US,
